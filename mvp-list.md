@@ -10,8 +10,7 @@ Machine Learning Base:
 3. Learn how to win
 
 Additions:
-1. About modal describing the game
-2. Production ReadMe
+1. Production ReadMe
 
 Bonus:
 
